@@ -242,6 +242,34 @@ h2 {
     font-size: 1.55rem;
 }
 
+.tool-list {
+    margin: 14px 0 0;
+    padding: 0 0 0 24px;
+    color: #536575;
+}
+
+.tool-list li {
+    display: list-item;
+    width: auto;
+    min-height: auto;
+    margin: 0 0 9px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.check-box {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    margin: 0 9px 0 2px;
+    border: 1px solid #2d6d6a;
+    border-radius: 3px;
+    vertical-align: -1px;
+}
+
 .skills-list p {
     max-width: 410px;
     margin: 0;
