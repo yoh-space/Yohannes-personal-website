@@ -70,13 +70,17 @@ nav a:focus,
 }
 
 .hero {
-    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
     min-height: 560px;
     padding: 150px 0 130px;
 }
 
 .hero-copy {
-    width: 68%;
+    width: 58%;
+    flex: 1 1 58%;
 }
 
 .project-label,
@@ -118,20 +122,15 @@ h1 {
     text-decoration: none;
 }
 
-.initial-mark {
-    position: absolute;
-    right: 5%;
-    bottom: 92px;
-    width: 150px;
-    height: 150px;
-    border: 0;
+.profile-photo {
+    flex: 0 0 280px;
+    width: 280px;
+    height: 280px;
+    border: 8px solid #fffdf9;
     border-radius: 50%;
-    background-color: #dce9e5;
-    color: #2d6d6a;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 7rem;
-    line-height: 145px;
-    text-align: center;
+    box-shadow: 0 12px 28px rgba(38, 55, 70, 0.14);
+    object-fit: cover;
+    object-position: center 28%;
 }
 
 .content-section {
@@ -496,6 +495,7 @@ h2 {
     }
 
     .hero {
+        display: block;
         min-height: 650px;
         padding-top: 78px;
     }
@@ -510,13 +510,11 @@ h2 {
         font-size: 3.5rem;
     }
 
-    .initial-mark {
-        right: auto;
-        bottom: 54px;
+    .profile-photo {
+        display: block;
         width: 100px;
         height: 100px;
-        font-size: 4.6rem;
-        line-height: 96px;
+        margin-top: 54px;
     }
 
     .content-section,
